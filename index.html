@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Generador de Código QR</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <section class="tarjeta">
+
+            <h1>📱 Generador de Código QR</h1>
+
+            <p class="descripcion">
+                Ingresá una URL para generar un código QR
+                y acceder rápidamente a nuestro proyecto.
+            </p>
+
+            <label for="url">
+                URL del proyecto
+            </label>
+
+            <input
+                type="url"
+                id="url"
+                placeholder="https://github.com/usuario/proyecto"
+                aria-describedby="ayuda"
+            >
+
+            <p id="ayuda" class="ayuda">
+                La dirección debe comenzar con https://
+            </p>
+
+            <button id="generar">
+                Generar QR
+            </button>
+
+            <div
+                id="mensaje"
+                class="mensaje"
+                role="alert"
+                aria-live="polite">
+            </div>
+
+            <div
+                id="qrcode"
+                class="qr"
+                aria-label="Código QR generado">
+            </div>
+
+            <button
+                id="limpiar"
+                class="secundario">
+                Limpiar
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Librería QRCode.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- Nuestro JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
